@@ -16,6 +16,7 @@
 
 - 作業開始時に `git status --short --branch` と `git worktree list` で対象を確認する。他の作業ツリーには変更を加えない。
 - 変更後はルートで `sh .paseo/check.sh` を実行し、未追跡ファイルとプロジェクト固有のテストも別途確認する。
+- Paseo 設定の動作確認には `sh .paseo/setup.sh` を実行し、作業ツリーとブランチを確認する。`sh -n .paseo/setup.sh` と `sh -n .paseo/check.sh` で構文を検査する。
 
 ## Git と自己確認
 
