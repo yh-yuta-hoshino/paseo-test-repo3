@@ -7,3 +7,11 @@ Desktop.ini
 .env.*
 !.env.example
 !.env.*.example
+
+# ローカル設定と生成物
+.vscode/
+.idea/
+*.log
+coverage/
+dist/
+build/
